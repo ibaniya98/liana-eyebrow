@@ -51,7 +51,7 @@ function PhotoThumbnail({ imageSrc, altText }: PhotoThumbnailProps) {
 
 export default function Gallery() {
   return (
-    <SimpleGrid columns={{ base: 1, sm: 2, md: 3 }} spacing={[5, null, 10]}>
+    <SimpleGrid columns={{ base: 1, sm: 1, md: 3 }} spacing={[5, null, 10]}>
       {photos.map((photo, index) => {
         const key = `${index}-${photo}`;
         return <PhotoThumbnail imageSrc={photo} altText={photo} key={key} />;
